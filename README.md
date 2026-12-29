@@ -1,14 +1,16 @@
+
+
 <div align="center">
 
 <img src="./assets/banner.png" alt="Rodrigo Tripa — Cybersecurity" width="100%">
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=OFFENSIVE+SECURITY;PENETRATION+TESTING;RED+TEAM;LINUX+SECURITY;SECURITY+RESEARCH;OPSEC+%26+PRIVACY;SECURITY+TOOLING" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=OFFENSIVE+SECURITY;PENETRATION+TESTING;LINUX+%26+NETWORK+SECURITY;WINDOWS+%2F+ACTIVE+DIRECTORY;SECURITY+TOOLING;DIGITAL+FORENSICS;SECURITY+RESEARCH" alt="Typing animation">
 
 <br>
 
-`CYBERSECURITY STUDENT` · `OFFENSIVE SECURITY` · `LINUX` · `OPSEC`
+`CYBERSECURITY STUDENT` · `OFFENSIVE SECURITY` · `LINUX` · `NETWORKING`
 
 <br><br>
 
@@ -27,15 +29,15 @@
 
 # About
 
-I'm a cybersecurity student from Portugal focused on offensive security, penetration testing, Linux-based systems and security research.
+I'm a cybersecurity-focused student from Portugal, primarily interested in **offensive security, penetration testing, Linux, networking and system security**.
 
-I build practical security tools, maintain technical documentation and experiment with systems through personal projects, virtualized environments and hands-on labs.
+My approach to learning is practical. I work with isolated virtualized environments, study network and operating-system behaviour, explore common attack surfaces, develop small security tools and document the techniques and concepts I encounter.
 
-My current path is centered around understanding how systems work, how they fail, and how they can be assessed from an offensive security perspective.
+My current cybersecurity focus includes reconnaissance, enumeration, vulnerability assessment, Linux and Windows security, web applications, Active Directory fundamentals and privilege escalation.
 
-I'm also an experienced student in internet anonymity, privacy and online operational security (OPSEC), with hands-on study of Tor Browser, Tails, compartmentalized environments and privacy-oriented workflows.
+Cybersecurity is my main direction, but I also work on projects involving **software engineering, scientific computing and economic data analysis**. These areas allow me to develop stronger programming, mathematical, analytical and problem-solving skills.
 
-Rather than focusing only on running tools, I aim to understand the underlying systems, attack surfaces and techniques behind them.
+I value understanding how systems work rather than simply learning how to operate tools. My projects are developed progressively, with an emphasis on technical accuracy, reproducibility and clear documentation.
 
 </td>
 
@@ -55,11 +57,12 @@ Rather than focusing only on running tools, I aim to understand the underlying s
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
 │  IDENTITY       CYBERSECURITY STUDENT                        │
-│  DOMAIN         OFFENSIVE SECURITY                           │
-│  FOCUS          PENTESTING / RED TEAM                        │
-│  SYSTEMS        LINUX / NETWORKING / PRIVACY                 │
-│  BUILDING       SECURITY TOOLS / RESEARCH / INFRASTRUCTURE   │
-│  OPSEC          ANONYMITY / PRIVACY / ONLINE OPSEC           │
+│  PRIMARY        OFFENSIVE SECURITY                           │
+│  FOCUS          PENETRATION TESTING / SECURITY RESEARCH      │
+│  SYSTEMS        LINUX / WINDOWS / NETWORKING                 │
+│  ENVIRONMENTS   VIRTUALIZED SECURITY LABS                   │
+│  DEVELOPMENT    PYTHON / BASH / SECURITY TOOLING             │
+│  SECONDARY      SOFTWARE ENGINEERING / SCIENTIFIC COMPUTING  │
 │  STATUS         LEARNING / BUILDING / RESEARCHING            │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
@@ -71,13 +74,15 @@ Rather than focusing only on running tools, I aim to understand the underlying s
 
 | Area | Focus |
 | ------------------ | ---------------------------------------------- |
-| Offensive Security | Penetration Testing · Red Team |
-| Systems | Linux · Windows · System Administration |
-| Networking | TCP/IP · DNS · HTTP/S · Network Enumeration |
-| Development | Bash · Python · SQL · Security Tooling |
-| Privacy / OPSEC | Tor · Tails · Anonymity · Compartmentalization |
-| Infrastructure | VirtualBox · Docker · Virtualized Labs |
-| Research | Cybersecurity · Networking · Privacy · Digital Forensics |
+| Offensive Security | Penetration Testing · Reconnaissance · Enumeration |
+| Network Security | TCP/IP · DNS · HTTP/S · Service Enumeration |
+| System Security | Linux · Windows · Permissions · Hardening |
+| Windows Security | Active Directory · Authentication · Domain Fundamentals |
+| Web Security | Web Application Testing · OWASP Concepts |
+| Security Research | Vulnerability Analysis · Digital Forensics |
+| Development | Python · Bash · SQL · Security Tooling |
+| Infrastructure | VirtualBox · Docker · Isolated Labs |
+| Complementary Areas | Software Engineering · Scientific Computing · Economics |
 
 ---
 
@@ -90,12 +95,12 @@ Rather than focusing only on running tools, I aim to understand the underlying s
 ```text
 [01] Offensive Security
 [02] Penetration Testing
-[03] Linux
+[03] Linux & System Security
 [04] Networking
-[05] Privacy / OPSEC
+[05] Windows & Active Directory
 [06] Security Tooling
-[07] Technical Documentation
-[08] Security Research
+[07] Digital Forensics
+[08] Software Engineering
 ```
 
 </td>
@@ -117,29 +122,63 @@ Rather than focusing only on running tools, I aim to understand the underlying s
 
 <td width="50%" valign="top">
 
-### NERO
+### VIRTUALIZED PENTESTING LAB
 
-An experimental AI project currently under active development.
+An isolated VirtualBox environment for studying penetration-testing methodology and system security.
 
-The project is part of my broader experimentation with software, automation and personal infrastructure.
+The lab contains multiple Linux and Windows virtual machines, including a Windows domain environment.
 
-> **ACTIVE DEVELOPMENT**
->
-> Subject to change.
+Current practice areas include:
+
+- Reconnaissance and enumeration
+- Initial access
+- Linux and Windows privilege escalation
+- Credential access
+- Active Directory fundamentals
+- Lateral movement
+
+> **HANDS-ON SECURITY PRACTICE**
 
 </td>
 
 <td width="50%" valign="top">
 
-### SECURITY RESEARCH
+### GAIA
 
-Independent research into systems, privacy, anonymity and security.
+A modular software project focused on building a structured and extensible system architecture.
 
-Research is documented separately from ordinary learning notes, with emphasis on technical methodology and reproducible observations.
+The Core has reached a stabilized milestone, including module contracts, lifecycle definitions, execution orchestration, CLI demonstrations and integration testing.
 
-> **ONGOING RESEARCH**
->
-> Subject to change.
+The next development stage moves beyond the Core into higher-level algorithmic functionality.
+
+> **CORE STABILIZED · DEVELOPMENT CONTINUES**
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+### ECONOMIC RESEARCH LAB
+
+An independent Python project combining economic data, software engineering and quantitative exploration.
+
+The application retrieves official statistical data from Eurostat and provides data processing, filtering, visualization and export capabilities.
+
+> **ACTIVE DEVELOPMENT**
+
+</td>
+
+<td width="50%" valign="top">
+
+### CYBER NOTES
+
+A continuously evolving cybersecurity knowledge system built with Obsidian and Markdown.
+
+It separates foundational cybersecurity knowledge from more specialized penetration-testing material, supporting structured learning, practical documentation and long-term reference.
+
+> **CONTINUOUSLY MAINTAINED**
 
 </td>
 
@@ -157,22 +196,22 @@ Research is documented separately from ordinary learning notes, with emphasis on
 
 ## Linux Security Audit Tool
 
-`LINUX` · `AUDITING` · `HARDENING`
+`LINUX` · `BASH` · `SECURITY AUDITING`
 
-A Linux security auditing project focused on identifying security-relevant system configurations, privilege-related risks and hardening issues.
+A Bash-based tool for auditing Linux systems and identifying security-relevant configurations, potential privilege-escalation vectors and hardening issues.
 
 **Checks include**
 
-* UID 0 accounts
-* Dangerous file permissions
-* SSH configuration
-* Open ports
-* SUID / SGID binaries
-* Sudoers configuration
-* Firewall status
-* Persistence mechanisms
-* Security updates
-* Report integrity
+- UID 0 accounts
+- Dangerous file permissions
+- SSH configuration
+- Open ports
+- SUID / SGID binaries
+- Sudoers configuration
+- Firewall status
+- Persistence mechanisms
+- Security updates
+- Report integrity
 
 [View Repository →](https://github.com/Rodrigo-Tripa/linux-security-audit-tool)
 
@@ -182,38 +221,43 @@ A Linux security auditing project focused on identifying security-relevant syste
 
 ## MetaTrace Lite
 
-`DIGITAL FORENSICS` · `METADATA` · `IMAGE ANALYSIS`
+`PYTHON` · `DIGITAL FORENSICS` · `EXIF`
 
-A lightweight Python forensic tool for image metadata extraction, EXIF analysis and forensic indicator detection.
+A modular Python tool for image metadata extraction and preliminary forensic analysis.
+
+Designed to help identify relevant metadata and potential indicators during initial evidence inspection.
 
 **Features include**
 
-* EXIF extraction
-* GPS coordinate analysis
-* Device identification
-* Editing software detection
-* DateTime validation
-* GPS accuracy assessment
-* Structured JSON reporting
+- EXIF metadata extraction
+- GPS coordinate analysis
+- Device identification
+- Editing software detection
+- DateTime validation
+- GPS accuracy assessment
+- Structured JSON reporting
+
+The tool is intended for preliminary analysis, not definitive forensic attribution.
 
 [View Repository →](https://github.com/Rodrigo-Tripa/metatrace-lite)
 
 </td>
 
 </tr>
-
 <tr>
 
 <td width="50%" valign="top">
 
-## Cyber Notes — Jr Fundamentals
+## Cyber Notes — Juniors Edition: Fundamentals
 
 `CYBERSECURITY` · `NETWORKING` · `LINUX`  
-`WINDOWS` · `ACTIVE DIRECTORY` · `WEB`
+`WINDOWS` · `WEB` · `SECURITY FUNDAMENTALS`
 
-A structured and continuously evolving cybersecurity knowledge base built through practical learning, research and technical documentation.
+A structured cybersecurity knowledge base covering the technical foundations required to understand computer systems, networks, operating systems and security mechanisms.
 
-The repository covers foundational security concepts and hands-on learning material, including networking, operating systems, Linux, Windows, Active Directory, cryptography, OSINT, web security and penetration testing.
+Topics include networking, Linux, Windows, web technologies, programming, cryptography, security principles and introductory offensive and defensive security.
+
+Built as a long-term reference using Obsidian and Markdown.
 
 [View Repository →](https://github.com/Rodrigo-Tripa/Cyber-Notes-Jr-Fundamentals)
 
@@ -221,47 +265,86 @@ The repository covers foundational security concepts and hands-on learning mater
 
 <td width="50%" valign="top">
 
-## Cyber Notes — Jr Advanced
+## Cyber Notes — Juniors Edition: Advanced
 
-`OFFENSIVE SECURITY` · `PENTESTING` · `SECURITY`
+`OFFENSIVE SECURITY` · `PENTESTING` · `NETWORKS`  
+`WEB` · `ACTIVE DIRECTORY` · `PRIVILEGE ESCALATION`
 
-The advanced continuation of my cybersecurity knowledge base, focused on deeper offensive-security concepts, practical techniques, walkthroughs and technical documentation.
+The advanced continuation of Cyber Notes, focused on practical penetration-testing methodology and offensive-security concepts.
 
-Built as a long-term reference while progressing through more advanced penetration-testing material.
+The knowledge base is being developed around reconnaissance, enumeration, vulnerability assessment, exploitation, credentials, privilege escalation and post-exploitation.
+
+Currently under development alongside practical security training.
 
 [View Repository →](https://github.com/Rodrigo-Tripa/Cyber-Notes-Jr-Advanced)
 
 </td>
 
 </tr>
-
 <tr>
 
 <td width="50%" valign="top">
 
-## PentAssist
+## Economic Research Lab
 
-`EXPERIMENTAL` · `SECURITY TOOLING`
+`PYTHON` · `ECONOMICS` · `DATA ANALYSIS`
 
-An experimental project exploring automation and assistance for penetration-testing workflows.
+An independent application for retrieving, processing and exploring official economic statistics from Eurostat.
 
-> **SUBJECT TO CHANGE**
+Current capabilities include dataset retrieval, metadata processing, dimension filtering, searchable data tables, visualization and data export.
 
-[View Repository →](https://github.com/Rodrigo-Tripa/pentassist)
+The project combines software engineering with quantitative and economic analysis.
+
+[View Repository →](https://github.com/Rodrigo-Tripa/Economic)
 
 </td>
 
 <td width="50%" valign="top">
 
-## cracker1
+## GAIA
 
-`EXPERIMENTAL` · `SECURITY`
+`SOFTWARE ENGINEERING` · `ARCHITECTURE` · `PYTHON`
 
-An experimental security project developed to explore password and authentication-related concepts in controlled environments.
+A modular software project built around explicit module contracts, lifecycle management and execution orchestration.
 
-> **SUBJECT TO CHANGE**
+The Core milestone has been completed and stabilized, with integration tests and documented architectural decisions.
 
-[View Repository →](https://github.com/Rodrigo-Tripa/cracker1)
+Further algorithmic development is the next major stage.
+
+[View Repository →](https://github.com/Rodrigo-Tripa/GAIA)
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+## Genome Evolution Lab
+
+`SCIENTIFIC COMPUTING` · `GENETICS` · `MODELLING`
+
+A computational research project exploring the modelling of genetic variation, phenotypic expression and evolutionary processes.
+
+The current specification defines an individual-level genetic model based on five loci, using *Drosophila melanogaster* as its biological reference.
+
+The project is currently in its documentation and specification stage; a working population simulator has not yet been implemented.
+
+[View Repository →](https://github.com/Rodrigo-Tripa/Evolution)
+
+</td>
+
+<td width="50%" valign="top">
+
+## Personal Website
+
+`WEB DEVELOPMENT` · `PORTFOLIO` · `TECHNICAL DOCUMENTATION`
+
+My personal website and research hub, bringing together projects, technical documentation, cybersecurity interests and ongoing work.
+
+Designed to serve as a central point for presenting my work and documenting my development across technical disciplines.
+
+[Visit Website →](https://rodrigotripa.dev)
 
 </td>
 
@@ -272,31 +355,27 @@ An experimental security project developed to explore password and authenticatio
 
 # TOOLKIT
 
+The technologies and tools below represent my current learning and project experience. Familiarity varies by tool and subject; the list is not intended to imply professional proficiency across every area.
+
 ### Operating Systems
 
-![Arch Linux](https://img.shields.io/badge/ARCH_LINUX-000000?style=for-the-badge&logo=archlinux&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/KALI_LINUX-000000?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Debian](https://img.shields.io/badge/DEBIAN-000000?style=for-the-badge&logo=debian&logoColor=white)
-![Fedora](https://img.shields.io/badge/FEDORA-000000?style=for-the-badge&logo=fedora&logoColor=white)
-![Tails](https://img.shields.io/badge/TAILS-000000?style=for-the-badge&logo=tails&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/ARCH_LINUX-000000?style=for-the-badge&logo=archlinux&logoColor=white)
 ![Windows](https://img.shields.io/badge/WINDOWS-000000?style=for-the-badge&logo=windows&logoColor=white)
 
 ### Security / Pentesting
 
 ![Nmap](https://img.shields.io/badge/NMAP-000000?style=for-the-badge&logo=nmap&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/BURP_SUITE-000000?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/METASPLOIT-000000?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Gobuster](https://img.shields.io/badge/GOBUSTER-000000?style=for-the-badge)
 ![ffuf](https://img.shields.io/badge/FFUF-000000?style=for-the-badge)
-![Feroxbuster](https://img.shields.io/badge/FEROXBUSTER-000000?style=for-the-badge)
-![Nikto](https://img.shields.io/badge/NIKTO-000000?style=for-the-badge)
 ![Hydra](https://img.shields.io/badge/HYDRA-000000?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/METASPLOIT-000000?style=for-the-badge)
 ![SQLMap](https://img.shields.io/badge/SQLMAP-000000?style=for-the-badge)
 ![Netcat](https://img.shields.io/badge/NETCAT-000000?style=for-the-badge)
 ![John the Ripper](https://img.shields.io/badge/JOHN_THE_RIPPER-000000?style=for-the-badge)
 ![Hashcat](https://img.shields.io/badge/HASHCAT-000000?style=for-the-badge)
-![enum4linux](https://img.shields.io/badge/ENUM4LINUX-000000?style=for-the-badge)
-![smbclient](https://img.shields.io/badge/SMBCLIENT-000000?style=for-the-badge)
 ![SearchSploit](https://img.shields.io/badge/SEARCHSPLOIT-000000?style=for-the-badge)
 
 ### Network / Analysis
@@ -307,39 +386,35 @@ An experimental security project developed to explore password and authenticatio
 ![dig](https://img.shields.io/badge/DIG-000000?style=for-the-badge)
 ![WHOIS](https://img.shields.io/badge/WHOIS-000000?style=for-the-badge)
 
-### Privacy / OPSEC
+### Privacy / OPSEC — Areas of Study
 
 ![Tor Browser](https://img.shields.io/badge/TOR_BROWSER-000000?style=for-the-badge&logo=torproject&logoColor=white)
 ![Tails](https://img.shields.io/badge/TAILS-000000?style=for-the-badge&logo=tails&logoColor=white)
-![Tor](https://img.shields.io/badge/TOR-000000?style=for-the-badge&logo=torproject&logoColor=white)
 
-`ANONYMITY` · `PRIVACY` · `OPSEC` · `COMPARTMENTALIZATION`
+`PRIVACY` · `ANONYMITY` · `THREAT MODELLING` · `COMPARTMENTALIZATION`
 
 ### Languages
 
-![Bash](https://img.shields.io/badge/BASH-000000?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/BASH-000000?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Infrastructure / Development
 
 ![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VIRTUALBOX-000000?style=for-the-badge&logo=virtualbox&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/OBSIDIAN-000000?style=for-the-badge&logo=obsidian&logoColor=white)
 
 ---
 
 # LEARNING
 
-My learning is driven primarily through hands-on practice, personal projects, technical documentation, security research and TryHackMe.
-
-### Current Areas
-
-`LINUX` · `NETWORKING` · `WINDOWS`  
-`ACTIVE DIRECTORY` · `DOCKER` · `BASH`  
-`PYTHON` · `SQL` · `OFFENSIVE SECURITY`  
-`PRIVACY` · `OPSEC` · `PENETRATION TESTING`
+My learning process combines structured cybersecurity training, practical labs, independent research, programming and technical documentation.
 
 ### TryHackMe
 
@@ -349,57 +424,78 @@ My learning is driven primarily through hands-on practice, personal projects, te
 
 [`CYBER SECURITY 101`](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-DQ0IMORG7N.pdf)
 
-**Current**
+**In Progress**
 
 `JR PENETRATION TESTER`
 
-My TryHackMe learning material is documented through my cybersecurity knowledge bases, alongside independent notes and walkthroughs.
+My practical learning is documented through Cyber Notes, where course material is reorganized into a structured technical knowledge base.
 
 [View Learning Notes →](https://github.com/Rodrigo-Tripa/Cyber-Notes-Jr-Advanced)
 
-### Other Learning
+### Additional Learning
 
 `CISCO NETWORKING ACADEMY — ETHICAL HACKER`
 
-Studying networking and ethical-hacking concepts in parallel with practical penetration-testing labs.
+Studying networking and ethical-hacking concepts alongside practical penetration-testing exercises.
+
+### Current Technical Foundations
+
+`LINUX` · `NETWORKING` · `WINDOWS`  
+`ACTIVE DIRECTORY` · `PYTHON` · `BASH`  
+`WEB TECHNOLOGIES` · `DATABASES`  
+`SOFTWARE ENGINEERING` · `MATHEMATICS`
 
 ---
 
 # RESEARCH
 
-My research work focuses on understanding systems beyond the standard penetration-testing workflow.
-
-Current interests include:
+My research interests extend beyond the use of security tools. I am interested in understanding the technical principles, system behaviour and underlying mechanisms that make technologies work.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### SECURITY
+### CYBERSECURITY
 
-`OPERATING SYSTEMS`  
-`NETWORKING`  
-`LINUX SECURITY`  
-`DIGITAL FORENSICS`  
-`SECURITY ARCHITECTURE`
+`OFFENSIVE SECURITY`
+
+`NETWORK SECURITY`
+
+`LINUX & WINDOWS SECURITY`
+
+`WEB APPLICATION SECURITY`
+
+`ACTIVE DIRECTORY`
+
+`DIGITAL FORENSICS`
+
+`PRIVACY & ANONYMITY`
 
 </td>
 
 <td width="50%" valign="top">
 
-### PRIVACY
+### COMPUTATION & SCIENCE
 
-`INTERNET ANONYMITY`  
-`TOR`  
-`TAILS`  
-`OPSEC`  
-`COMPARTMENTALIZATION`
+`SOFTWARE ENGINEERING`
+
+`SCIENTIFIC COMPUTING`
+
+`COMPUTATIONAL MODELLING`
+
+`GENETICS & EVOLUTION`
+
+`MATHEMATICS & STATISTICS`
+
+`ECONOMIC DATA ANALYSIS`
+
+`DATA VISUALIZATION`
 
 </td>
 </tr>
 </table>
 
-Research is documented through technical write-ups and dedicated research pages rather than being mixed into ordinary learning notes.
+I approach these areas as complementary fields of study. The objective is to develop a broad technical foundation while maintaining cybersecurity as my primary direction.
 
 ---
 
@@ -425,10 +521,11 @@ Research is documented through technical write-ups and dedicated research pages 
 
 `RODRIGO TRIPA`
 
-CYBERSECURITY · OFFENSIVE SECURITY · LINUX · OPSEC
+CYBERSECURITY · OFFENSIVE SECURITY · SOFTWARE ENGINEERING
 
 <br><br>
 
-*Building systems. Studying security.*
+*Understand systems. Test assumptions. Keep building.*
 
 </div>
+
